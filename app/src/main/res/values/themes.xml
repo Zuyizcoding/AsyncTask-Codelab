@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AppCompat-based theme so MainActivity (which extends AppCompatActivity)
+         works correctly on all API 21+ devices. -->
+    <style name="Theme.AsyncTask" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Optionally customise colours here -->
+    </style>
+</resources>
